@@ -32,7 +32,7 @@
 ## 当前进度
 
 - [x] 创建 GitHub 仓库和 README
-- [ ] FastAPI 基础结构
+- [x] FastAPI 基础结构
 - [ ] TXT 文档读取与切片
 - [ ] PDF 文档读取
 - [ ] Chroma 入库与检索
